@@ -89,19 +89,6 @@ Leave out `--base-url` to use the real Bunpro API.
 
 ---
 
-## Technical Details
-
-- Vala compiled to C with GTK 2 and libcurl, the libraries the Kindle firmware
-  already has. JSON is parsed by a vendored copy of
-  [cJSON](https://github.com/DaveGamble/cJSON).
-- The firmware ships GLib 2.29, so the code avoids `async`, private fields and
-  automatic properties. `tools/check-glib-compat.py` checks this as part of
-  `meson test`.
-- Requests go to `https://api.bunpro.jp/api/frontend` with
-  `?dangerously_authenticate_using_api_token=true`.
-
----
-
 ## Known Limits
 
 - Audio isn't supported.
@@ -114,6 +101,6 @@ Leave out `--base-url` to use the real Bunpro API.
 ## Final Note
 
 This is a personal project and it isn't affiliated with Bunpro. Use it at
-your own risk. Issues and pull requests are welcome.
+your own risk.
 
 cJSON (`src/third_party/cjson`) is under the MIT license.
