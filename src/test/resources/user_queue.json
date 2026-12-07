@@ -1,0 +1,63 @@
+{
+ "data": [
+  {
+   "id": "1",
+   "type": "deck_setting",
+   "attributes": {
+    "id": 1,
+    "deck_id": 8,
+    "actively_studying": true,
+    "batch_size": 1
+   }
+  },
+  {
+   "id": "2",
+   "type": "deck_setting",
+   "attributes": {
+    "id": 2,
+    "deck_id": 30,
+    "actively_studying": false,
+    "batch_size": 5
+   }
+  },
+  {
+   "id": "3",
+   "type": "deck_setting",
+   "attributes": {
+    "id": 3,
+    "deck_id": 19,
+    "actively_studying": true,
+    "batch_size": 5
+   }
+  }
+ ],
+ "included": [
+  {
+   "id": "8",
+   "type": "deck",
+   "attributes": {
+    "id": 8,
+    "title": "Bunpro N4 Grammar",
+    "deck_type": "grammar"
+   }
+  },
+  {
+   "id": "30",
+   "type": "deck",
+   "attributes": {
+    "id": 30,
+    "title": "Bunpro N5 Vocab",
+    "deck_type": "vocab"
+   }
+  },
+  {
+   "id": "19",
+   "type": "deck",
+   "attributes": {
+    "id": 19,
+    "title": "Bunpro N4 Vocab",
+    "deck_type": "vocab"
+   }
+  }
+ ]
+}

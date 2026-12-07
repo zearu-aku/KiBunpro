@@ -1,0 +1,422 @@
+{
+    "review_session_id": 31735459,
+    "pending_attempt": [
+        {
+            "data": {
+                "id": "70649998",
+                "type": "review",
+                "attributes": {
+                    "id": 70649998,
+                    "streak": 0,
+                    "next_review": "2017-09-15T04:29:16.122Z",
+                    "complete": false,
+                    "is_fsrs": false,
+                    "is_recurring_mastered": false,
+                    "review_misses": 0,
+                    "started_studying_at": null,
+                    "reviewable_id": 170,
+                    "reviewable_type": "GrammarPoint",
+                    "default_input_type": "Cloze",
+                    "user_synonyms": "",
+                    "created_at": "2026-11-12T14:47:04.148Z",
+                    "updated_at": "2026-11-12T14:47:04.185Z",
+                    "accuracy": null,
+                    "times_studied": 0,
+                    "ghost_count": 0
+                },
+                "relationships": {
+                    "study_question": {
+                        "data": {
+                            "id": "3279",
+                            "type": "study_question"
+                        }
+                    },
+                    "reviewable": {
+                        "data": {
+                            "id": "170",
+                            "type": "grammar_point"
+                        }
+                    }
+                }
+            },
+            "included": [
+                {
+                    "id": "3279",
+                    "type": "study_question",
+                    "attributes": {
+                        "id": 3279,
+                        "content": "先生（せんせい）<span class=\"gp-popout\" data-gp-id=\"6\">の</span>話（はなし）<span class=\"gp-popout\" data-gp-id=\"21\">を</span>____よ。",
+                        "answer": "きかなければならない",
+                        "alternate_grammar": [
+                            "きかなければなりません",
+                            "きかなければならない"
+                        ],
+                        "kanji_answer": "聞（き）かなければならない",
+                        "kanji_alt_grammar": [
+                            "聞（き）かなければなりません",
+                            "聞（き）かなければならない"
+                        ],
+                        "male_audio_url": "https://dk3kgylsgq3k1.cloudfront.net/audio/N4/Lesson9/170/male_audio/230411_1232_03.mp3",
+                        "female_audio_url": "https://dk3kgylsgq3k1.cloudfront.net/audio/grammar/n4/先生の話を聞かなければならないよ。.mp3",
+                        "word_prompt": "聞（き）<span class='gp-popout' data-gp-id='26'>く</span>",
+                        "question_type": "cloze",
+                        "sentence_order": 0,
+                        "validation_status": "validated",
+                        "level": "",
+                        "has_tts_audio": false,
+                        "alternate_answers": {
+                            "きかなければいけない": {
+                                "en": "Let's try a different grammar pattern with a stronger nuance.",
+                                "es": "Prueba con un patrón gramatical diferente que tenga un matiz más fuerte.",
+                                "fr": "Essayons une autre construction grammaticale avec une nuance plus marquée.",
+                                "id": "Mari coba pola tata bahasa lain dengan nuansa yang lebih kuat."
+                            },
+                            "きかなくてはいけない": {
+                                "en": "Let's try a different grammar pattern with a stronger nuance.",
+                                "es": "Prueba con un patrón gramatical diferente que tenga un matiz más fuerte.",
+                                "fr": "Essayons une autre construction grammaticale avec une nuance plus marquée.",
+                                "id": "Mari coba pola tata bahasa lain dengan nuansa yang lebih kuat."
+                            },
+                            "きかなくてはなりません": {
+                                "en": "Let's try a different grammar pattern with a stronger nuance.",
+                                "es": "Prueba con un patrón gramatical diferente que tenga un matiz más fuerte.",
+                                "fr": "Essayons une autre construction grammaticale avec une nuance plus marquée.",
+                                "id": "Mari coba pola tata bahasa lain dengan nuansa yang lebih kuat."
+                            },
+                            "きかないといけない": {
+                                "en": "Let's try a different grammar pattern with a stronger nuance.",
+                                "es": "Prueba con un patrón gramatical diferente que tenga un matiz más fuerte.",
+                                "fr": "Essayons une autre construction grammaticale avec une nuance plus marquée.",
+                                "id": "Mari coba pola tata bahasa lain dengan nuansa yang lebih kuat."
+                            }
+                        },
+                        "wrong_answers": {
+                            "きけばならない": {
+                                "en": "To use this grammar structure, you will need to use the negated form of the prompted verb.",
+                                "es": "Para usar esta estructura gramatical, necesitas la forma negativa del verbo indicado.",
+                                "fr": "Pour utiliser cette structure grammaticale, vous devrez employer la forme négative du verbe proposé."
+                            },
+                            "きければならない": {
+                                "en": "To use this grammar structure, you will need to use the negated form of the prompted verb.",
+                                "es": "Para usar esta estructura gramatical, necesitas la forma negativa del verbo indicado.",
+                                "fr": "Pour utiliser cette structure grammaticale, vous devrez employer la forme négative du verbe proposé."
+                            },
+                            "きかないといけない": {
+                                "en": "Could you try using a more formal grammar point?",
+                                "es": "Prueba con un punto gramatical más formal.",
+                                "fr": "Pourriez-vous essayer d'utiliser un point de grammaire plus formel ?"
+                            },
+                            "きかなくてはならない": {
+                                "en": "Could you try conjugating the verb with a grammar point that is slightly more formal?",
+                                "es": "Prueba a conjugar el verbo con un punto gramatical un poco más formal.",
+                                "fr": "Pourriez-vous essayer de conjuguer le verbe avec un point de grammaire un peu plus formel ?"
+                            },
+                            "ききなければならない": {
+                                "en": "Could you try checking your conjugation?",
+                                "es": "¡Revisa la conjugación!",
+                                "fr": "Pourriez-vous vérifier votre conjugaison ?"
+                            },
+                            "きけなければならない": {
+                                "en": "Could you try checking your conjugation?",
+                                "es": "¡Revisa la conjugación!",
+                                "fr": "Pourriez-vous vérifier votre conjugaison ?"
+                            },
+                            "きなければならない": {
+                                "en": "Could you try checking your conjugation?",
+                                "es": "¡Revisa la conjugación!",
+                                "fr": "Pourriez-vous vérifier votre conjugaison ?"
+                            }
+                        },
+                        "sentenceable_type": "GrammarPoint",
+                        "sentenceable_id": 170,
+                        "raw": "",
+                        "translation": "You <strong>have to listen</strong> to the teacher (talk).",
+                        "tense": "Negative, Standard, Literary",
+                        "extra_info": "",
+                        "has_been_translated": true
+                    },
+                    "relationships": {
+                        "sentenceable": {
+                            "data": {
+                                "id": "170",
+                                "type": "grammar_point"
+                            }
+                        }
+                    }
+                },
+                {
+                    "id": "170",
+                    "type": "grammar_point",
+                    "attributes": {
+                        "id": 170,
+                        "level": "JLPT4",
+                        "lesson_id": 19,
+                        "part_of_speech": null,
+                        "register": "硬い",
+                        "word_type": "",
+                        "slug": "なければならない",
+                        "nuance": "何（なに）かを<strong>やらなくてはいけない</strong>ということを表（あらわ）す<strong>とても丁寧（ていねい）</strong>な<strong>仮定（かてい）法（ほう）</strong>。通常（つうじょう）は<strong>書（か）き言葉（ことば）</strong>として用（もち）いられる。",
+                        "grammar_order": 291,
+                        "discourse_link": "https://community.bunpro.jp/t/grammar-discussion/10076",
+                        "type_snake": "grammar_point",
+                        "type_pascal": "GrammarPoint",
+                        "coverage_vocab_ids": [
+                            315,
+                            359,
+                            1018,
+                            361,
+                            691,
+                            856,
+                            309,
+                            1512,
+                            594,
+                            580,
+                            513,
+                            381,
+                            358,
+                            957,
+                            27197,
+                            1032,
+                            1076,
+                            1549,
+                            627,
+                            192,
+                            637,
+                            266,
+                            397,
+                            905,
+                            334,
+                            443,
+                            685,
+                            324,
+                            1028,
+                            1982,
+                            138,
+                            610,
+                            68091,
+                            964,
+                            999
+                        ],
+                        "next_grammar_point": {
+                            "id": 180,
+                            "title": "つづける",
+                            "slug": "つづける"
+                        },
+                        "previous_grammar_point": {
+                            "id": 169,
+                            "title": "なければいけない",
+                            "slug": "なければいけない"
+                        },
+                        "lesson_count": "9/16",
+                        "title": "なければならない",
+                        "furigana": "なければならない",
+                        "meaning": "Must do, Have to do",
+                        "nuance_translation": "A <strong>very formal</strong>, <strong>hypothetical</strong> way to say that something <strong>must</strong> be done, that is <strong>usually only written</strong>.",
+                        "rare_kanji_warning": "",
+                        "caution": "Verb[ない]+と+<strong>いけない</strong>/<strong>ならない</strong> is also used to express duty or necessity.",
+                        "polite_structure": "<span class='gp-popout' data-gp-id='154'>Verb［<del>ない</del>］ + <span class='chui'>な</span><strong>ければ</span> + なりません</strong><br><span class='gp-popout' data-gp-id='74'>Verb［<del>ない</del>］ + <span class='chui'>な</span><strong>きゃ</span> + なりません</strong><br>",
+                        "casual_structure": "<span class='gp-popout' data-gp-id='154'>Verb［<del>ない</del>］ + <span class='chui'>な</span><strong>ければ</span> + ならない</strong><br><span class='gp-popout' data-gp-id='74'>Verb［<del>ない</del>］ + <span class='chui'>な</span><strong>きゃ</span> + ならない</strong><br>",
+                        "part_of_speech_translation": null,
+                        "register_translation": "Formal",
+                        "word_type_translation": "",
+                        "metadata": "なければならない, なきゃならない, nakerebanaranai, nakyanaranai, expression, keigo, teineigo, teinei, double negative, auxiliary verb, written, polite"
+                    },
+                    "relationships": {}
+                }
+            ]
+        },
+        {
+            "data": {
+                "id": "70650000",
+                "type": "review",
+                "attributes": {
+                    "id": 70650000,
+                    "streak": 0,
+                    "next_review": "2017-09-15T04:29:16.122Z",
+                    "complete": false,
+                    "is_fsrs": false,
+                    "is_recurring_mastered": false,
+                    "review_misses": 0,
+                    "started_studying_at": null,
+                    "reviewable_id": 180,
+                    "reviewable_type": "GrammarPoint",
+                    "default_input_type": "Cloze",
+                    "user_synonyms": "",
+                    "created_at": "2026-11-12T14:47:04.193Z",
+                    "updated_at": "2026-11-12T14:47:04.199Z",
+                    "accuracy": null,
+                    "times_studied": 0,
+                    "ghost_count": 0
+                },
+                "relationships": {
+                    "study_question": {
+                        "data": {
+                            "id": "359",
+                            "type": "study_question"
+                        }
+                    },
+                    "reviewable": {
+                        "data": {
+                            "id": "180",
+                            "type": "grammar_point"
+                        }
+                    }
+                }
+            },
+            "included": [
+                {
+                    "id": "359",
+                    "type": "study_question",
+                    "attributes": {
+                        "id": 359,
+                        "content": "テレビ<span class=\"gp-popout\" data-gp-id=\"21\">を</span>____<span class=\"gp-popout\" data-gp-id=\"80\">つもり</span><span class=\"gp-popout\" data-gp-id=\"2\">です</span><span class=\"gp-popout\" data-gp-id=\"8\">か</span>。",
+                        "answer": "みつづける",
+                        "alternate_grammar": [],
+                        "kanji_answer": "見（み）続（つづ）ける",
+                        "kanji_alt_grammar": [],
+                        "male_audio_url": "https://dk3kgylsgq3k1.cloudfront.net/audio/N4/Lesson9/180/male_audio/230411_1236_01.mp3",
+                        "female_audio_url": "https://dk3kgylsgq3k1.cloudfront.net/audio/grammar/n4/テレビを見続けるつもりですか。.mp3",
+                        "word_prompt": "見（み）<span class='gp-popout' data-gp-id='12'>る</span>",
+                        "question_type": "cloze",
+                        "sentence_order": 0,
+                        "validation_status": "validated",
+                        "level": "",
+                        "has_tts_audio": false,
+                        "alternate_answers": {
+                            "みつづく": {
+                                "en": "Check the tense hint!",
+                                "es": "¡Revisa la pista del tiempo verbal!",
+                                "fr": "Vérifiez l'indice de temps !",
+                                "id": "Perhatikan petunjuk waktu!"
+                            },
+                            "みつづけて": {
+                                "en": "Check the tense hint!",
+                                "es": "¡Revisa la pista del tiempo verbal!",
+                                "fr": "Vérifiez l'indice de temps !",
+                                "id": "Perhatikan petunjuk waktu!"
+                            }
+                        },
+                        "wrong_answers": {
+                            "みている": {
+                                "en": "We are looking for a grammar point that emphasizes that something is 'continuing'. ",
+                                "es": "Buscamos un punto gramatical que enfatiza que algo «continúa».",
+                                "fr": "Nous cherchons un point de grammaire qui souligne qu'une action est « en cours »."
+                            },
+                            "みてつづける": {
+                                "en": "This grammar structure can only be attached to the stem form of verbs.",
+                                "es": "Esta estructura gramatical solo puede conectarse a la raíz del verbo.",
+                                "fr": "Cette structure grammaticale ne peut être ajoutée qu'à la forme connective des verbes."
+                            }
+                        },
+                        "sentenceable_type": "GrammarPoint",
+                        "sentenceable_id": 180,
+                        "raw": "",
+                        "translation": "Do you plan to <strong>continue to watch</strong> TV?",
+                        "tense": "Standard",
+                        "extra_info": "",
+                        "has_been_translated": true
+                    },
+                    "relationships": {
+                        "sentenceable": {
+                            "data": {
+                                "id": "180",
+                                "type": "grammar_point"
+                            }
+                        }
+                    }
+                },
+                {
+                    "id": "180",
+                    "type": "grammar_point",
+                    "attributes": {
+                        "id": 180,
+                        "level": "JLPT4",
+                        "lesson_id": 19,
+                        "part_of_speech": null,
+                        "register": "一般",
+                        "word_type": "",
+                        "slug": "つづける",
+                        "nuance": "(A)は<strong>継続（けいぞく）する</strong>動作（どうさ）、又（また）は<strong>繰（く）り返（かえ）し行（おこな）われる</strong>動作（どうさ）だということを強調（きょうちょう）する表現（ひょうげん）。",
+                        "grammar_order": 292,
+                        "discourse_link": "https://community.bunpro.jp/t/grammar-discussion/10109",
+                        "type_snake": "grammar_point",
+                        "type_pascal": "GrammarPoint",
+                        "coverage_vocab_ids": [
+                            981,
+                            849,
+                            767,
+                            949,
+                            668,
+                            1046,
+                            397,
+                            15840,
+                            881,
+                            167,
+                            948,
+                            1815,
+                            830,
+                            724,
+                            624,
+                            102102,
+                            1919,
+                            466,
+                            1930,
+                            967,
+                            72444,
+                            1419,
+                            264,
+                            789,
+                            1557,
+                            2119,
+                            564,
+                            14749,
+                            958,
+                            138,
+                            49,
+                            759,
+                            952,
+                            1467,
+                            740,
+                            2111,
+                            2499,
+                            477,
+                            637,
+                            309,
+                            484,
+                            660,
+                            1047,
+                            1041
+                        ],
+                        "next_grammar_point": {
+                            "id": 386,
+                            "title": "ようにいう",
+                            "slug": "ようにいう"
+                        },
+                        "previous_grammar_point": {
+                            "id": 170,
+                            "title": "なければならない",
+                            "slug": "なければならない"
+                        },
+                        "lesson_count": "10/16",
+                        "title": "つづける",
+                        "furigana": "続（つづ）ける",
+                        "meaning": "To continue",
+                        "nuance_translation": "A phrase that highlights (A) as an action that is <strong>being continued</strong>, or occuring <strong>over and over</strong>.",
+                        "rare_kanji_warning": "",
+                        "caution": "",
+                        "polite_structure": "<span class='gp-popout' data-gp-id='26'>Verb［stem］</span>+ <strong>続けます</strong>",
+                        "casual_structure": "<span class='gp-popout' data-gp-id='26'>Verb［stem］</span>+ <strong>続ける</strong>",
+                        "part_of_speech_translation": null,
+                        "register_translation": "Standard",
+                        "word_type_translation": "",
+                        "metadata": "続ける, つづける, tudukeru, tsuzukeru, verb, る-verb, る verb, ru-verb, ru verb, ichidan, ichidan verb, one level, transitive, auxiliary verb, conjugation"
+                    },
+                    "relationships": {}
+                }
+            ]
+        }
+    ],
+    "total_pending_attempt_count": 2,
+    "pending_wrapup": [],
+    "total_pending_wrapup_count": 0
+}

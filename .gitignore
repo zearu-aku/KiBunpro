@@ -1,0 +1,32 @@
+# Meson build directories
+build/
+build-*/
+builddir/
+
+# Kindle packages
+dist/
+
+# CLang
+.cache/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Local settings and secrets (the API key lives in settings.ini)
+settings.ini
+*.env
+
+# Design notes and request screenshots; the screenshots contain session cookies
+prompt/

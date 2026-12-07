@@ -1,0 +1,248 @@
+{
+ "review_session_id": 31800000,
+ "pending_attempt": [
+  {
+   "data": {
+    "id": "900001",
+    "type": "review",
+    "attributes": {
+     "id": 900001,
+     "reviewable_id": 2114,
+     "reviewable_type": "Vocab",
+     "default_input_type": "Flashcard"
+    },
+    "relationships": {
+     "study_question": {
+      "data": {
+       "id": "1",
+       "type": "study_question"
+      }
+     },
+     "reviewable": {
+      "data": {
+       "id": "2114",
+       "type": "vocab"
+      }
+     }
+    }
+   },
+   "included": [
+    {
+     "id": "1",
+     "type": "study_question",
+     "attributes": {
+      "id": 1,
+      "content": "映画（えいが）の主人公（しゅじんこう）：「今（いま）すぐ<strong>名（な）</strong>を名乗（なの）りなさい！」",
+      "answer": null,
+      "alternate_grammar": [],
+      "kanji_answer": null,
+      "kanji_alt_grammar": [],
+      "word_prompt": null,
+      "question_type": "readonly",
+      "sentence_order": 3,
+      "level": "N4",
+      "alternate_answers": {},
+      "wrong_answers": {},
+      "sentenceable_type": "Vocab",
+      "sentenceable_id": 2114,
+      "translation": "The protagonist: 'Tell me your <strong>name</strong> right now!'",
+      "tense": ""
+     }
+    },
+    {
+     "id": "2114",
+     "type": "vocab",
+     "attributes": {
+      "id": 2114,
+      "title": "名",
+      "jlpt_level": "N4",
+      "furigana": "名（な）",
+      "kana": "な",
+      "meaning": "name, given name, title, fame, renown, reputation",
+      "nuance": "",
+      "nuance_translation": "A term used to refer to a person's or thing's designation.",
+      "accepted_answers": "name, given name, title, fame, renown, reputation",
+      "wrong_answers": "",
+      "jmdict_pos": [
+       "n",
+       "n",
+       "n"
+      ],
+      "jmdict_data": {
+       "sense": [
+        {
+         "partOfSpeech": [
+          "n"
+         ],
+         "gloss": [
+          {
+           "lang": "eng",
+           "text": "name"
+          },
+          {
+           "lang": "eng",
+           "text": "given name"
+          }
+         ]
+        },
+        {
+         "partOfSpeech": [
+          "n"
+         ],
+         "gloss": [
+          {
+           "lang": "eng",
+           "text": "title"
+          }
+         ]
+        },
+        {
+         "partOfSpeech": [
+          "n"
+         ],
+         "gloss": [
+          {
+           "lang": "eng",
+           "text": "fame"
+          },
+          {
+           "lang": "eng",
+           "text": "renown"
+          },
+          {
+           "lang": "eng",
+           "text": "reputation"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "data": {
+    "id": "900002",
+    "type": "review",
+    "attributes": {
+     "id": 900002,
+     "reviewable_id": 2114,
+     "reviewable_type": "Vocab",
+     "default_input_type": "Cloze"
+    },
+    "relationships": {
+     "study_question": {
+      "data": {
+       "id": "2",
+       "type": "study_question"
+      }
+     },
+     "reviewable": {
+      "data": {
+       "id": "2114",
+       "type": "vocab"
+      }
+     }
+    }
+   },
+   "included": [
+    {
+     "id": "2",
+     "type": "study_question",
+     "attributes": {
+      "id": 2,
+      "content": "彼（かれ）の父（ちち）の____は、ピーターではない。",
+      "answer": "な",
+      "alternate_grammar": [],
+      "kanji_answer": "名（な）",
+      "kanji_alt_grammar": [],
+      "word_prompt": null,
+      "question_type": "cloze",
+      "sentence_order": 1,
+      "level": "N4",
+      "alternate_answers": {},
+      "wrong_answers": {},
+      "sentenceable_type": "Vocab",
+      "sentenceable_id": 2114,
+      "translation": "His father's <strong>name</strong> is not Peter.",
+      "tense": ""
+     }
+    },
+    {
+     "id": "2114",
+     "type": "vocab",
+     "attributes": {
+      "id": 2114,
+      "title": "名",
+      "jlpt_level": "N4",
+      "furigana": "名（な）",
+      "kana": "な",
+      "meaning": "name, given name, title, fame, renown, reputation",
+      "nuance": "",
+      "nuance_translation": "A term used to refer to a person's or thing's designation.",
+      "accepted_answers": "name, given name, title, fame, renown, reputation",
+      "wrong_answers": "",
+      "jmdict_pos": [
+       "n",
+       "n",
+       "n"
+      ],
+      "jmdict_data": {
+       "sense": [
+        {
+         "partOfSpeech": [
+          "n"
+         ],
+         "gloss": [
+          {
+           "lang": "eng",
+           "text": "name"
+          },
+          {
+           "lang": "eng",
+           "text": "given name"
+          }
+         ]
+        },
+        {
+         "partOfSpeech": [
+          "n"
+         ],
+         "gloss": [
+          {
+           "lang": "eng",
+           "text": "title"
+          }
+         ]
+        },
+        {
+         "partOfSpeech": [
+          "n"
+         ],
+         "gloss": [
+          {
+           "lang": "eng",
+           "text": "fame"
+          },
+          {
+           "lang": "eng",
+           "text": "renown"
+          },
+          {
+           "lang": "eng",
+           "text": "reputation"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "total_pending_attempt_count": 2,
+ "pending_wrapup": [],
+ "total_pending_wrapup_count": 0
+}

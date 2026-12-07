@@ -1,0 +1,5 @@
+build
+build-kindle
+dist
+.cache
+.idea

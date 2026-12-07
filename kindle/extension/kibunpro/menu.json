@@ -1,0 +1,9 @@
+{
+  "items": [
+    {
+      "name": "KiBunpro",
+      "priority": 0,
+      "action": "bin/kibunpro.sh"
+    }
+  ]
+}
